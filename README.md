@@ -22,17 +22,14 @@ My primary focus is backend engineering, distributed systems, system design, and
 
 I enjoy solving complex engineering problems, designing reliable systems, optimizing databases, and building maintainable applications.
 
-I also explore AI-powered backend engineering and cross-platform application development with Flutter as a secondary skill.
+I also explore AI-powered backend engineering and cross-platform development with Flutter as a secondary skill.
 
 ```javascript
 const deependra = {
     role: "Backend Engineer",
     experience: "4+ Years",
 
-    languages: [
-        "JavaScript",
-        "TypeScript"
-    ],
+    languages: ["JavaScript", "TypeScript"],
 
     backend: [
         "Node.js",
@@ -44,11 +41,6 @@ const deependra = {
         "tRPC"
     ],
 
-    crossPlatform: [
-        "Flutter",
-        "Dart"
-    ],
-
     databases: [
         "MongoDB",
         "PostgreSQL",
@@ -56,20 +48,10 @@ const deependra = {
         "Redis"
     ],
 
-    messaging: [
-        "RabbitMQ",
-        "Apache Kafka"
-    ],
+    messaging: ["RabbitMQ", "Apache Kafka"],
+    workflowOrchestration: ["Temporal"],
 
-    workflowOrchestration: [
-        "Temporal"
-    ],
-
-    ormAndOdm: [
-        "Mongoose",
-        "Prisma",
-        "TypeORM"
-    ],
+    ormAndOdm: ["Mongoose", "Prisma", "TypeORM"],
 
     cloudAndInfrastructure: [
         "AWS",
@@ -78,29 +60,17 @@ const deependra = {
         "Kubernetes"
     ],
 
-    ciCd: [
-        "Jenkins",
-        "GitHub Actions"
-    ],
+    ciCd: ["Jenkins", "GitHub Actions"],
+    monitoring: ["Prometheus", "Grafana"],
 
-    monitoring: [
-        "Prometheus",
-        "Grafana"
-    ],
+    secondarySkills: ["Flutter", "Dart"],
 
-    engineeringFocus: [
+    focus: [
         "System Design",
         "Distributed Systems",
-        "Microservices Architecture",
-        "Event-Driven Architecture",
+        "Microservices",
         "Database Optimization",
-        "Scalable Backend Systems",
-        "Software Architecture",
         "Performance Engineering"
-    ],
-
-    problemSolving: [
-        "DSA"
     ],
 
     philosophy:
@@ -123,36 +93,26 @@ const deependra = {
 </div>
 
 - Data Structures & Algorithms
-- High-Level Design (HLD)
-- Low-Level Design (LLD)
-- System Design
-- Distributed Systems
-- Microservices Architecture
-- Event-Driven Architecture
-- Scalability & Reliability
+- High-Level Design (HLD) & Low-Level Design (LLD)
+- System Design & Software Architecture
+- Microservices & Event-Driven Architecture
+- Scalability, Reliability & Performance Engineering
 - Database Design & Optimization
-- Performance Engineering
-- Software Architecture & Design Patterns
+- Design Patterns
 
 ---
 
-# `production_backend_engineering` ⚙️
+# `backend_engineering` ⚙️
 
-Building maintainable, scalable, and production-ready backend applications using modern engineering practices.
+Building maintainable, scalable, and production-ready backend applications.
 
-- MVC & Modified MVC Architecture
-- Service Layer Architecture
-- Repository Pattern
-- Schema & Validation Layers
-- REST API Development
-- gRPC & GraphQL
-- tRPC
-- Modular & Scalable Project Structures
-- Background Jobs & Consumers
-- Queue-Based Processing
-- API Design & Versioning
+- MVC & Modular Architecture
+- Service Layer & Repository Pattern
+- Schema Design & Validation
+- REST API Design & Versioning
 - Authentication & Authorization
-- Error Handling & Logging
+- Background Jobs & Queue-Based Processing
+- Error Handling, Logging & Monitoring
 - Clean Architecture
 - Maintainable & Testable Codebases
 
@@ -160,91 +120,40 @@ Building maintainable, scalable, and production-ready backend applications using
 
 # `tech_stack` 🛠️
 
-## Backend Engineering
+## Backend & Languages
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=nodejs,express,js,ts&theme=dark" />
-
 </div>
 
-- Node.js — Backend Runtime
-- Express.js — Backend Framework
-- JavaScript — Application Development
-- TypeScript — Type-Safe Application Development
-- REST APIs — Service Communication
-- gRPC — High-Performance Service Communication
-- GraphQL — Flexible API Querying
-- tRPC — End-to-End Type-Safe APIs
+JavaScript · TypeScript · Node.js · Express.js · REST APIs · WebSocket · gRPC · GraphQL · tRPC
 
-## Database Engineering
+## Databases & ORM/ODM
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" />
-
 </div>
 
-| Technology | Focus |
-|---|---|
-| MongoDB | NoSQL & Document Data Modeling |
-| PostgreSQL | Relational Data Modeling |
-| MySQL | Relational Database Engineering |
-| Redis | Caching & In-Memory Data |
-| Database Indexing | Query Performance Optimization |
-| Data Modeling | Scalable Database Design |
+- **Databases:** MongoDB, PostgreSQL, MySQL, Redis
+- **ORM/ODM:** Mongoose, Prisma, TypeORM
+- **Database Engineering:** Data Modeling, Indexing, Query Optimization, Caching
 
-## ORM & ODM
+## Messaging & Workflow Orchestration
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeORM-A855F7?style=for-the-badge&logo=typeorm&logoColor=white" />
-
-</div>
-
-- Mongoose — MongoDB Object Document Mapper
-- Prisma — Type-Safe Database ORM
-- TypeORM — Object Relational Mapper
-
-## Messaging & Event Streaming
-
-<div align="center">
-
 <img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" />
-
+<img src="https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC" />
 </div>
 
-| Technology | Category |
-|---|---|
-| RabbitMQ | Message Broker & Asynchronous Processing |
-| Apache Kafka | Distributed Event Streaming |
-
+- RabbitMQ & Apache Kafka
 - Event-Driven Architecture
 - Producer & Consumer Patterns
-- Reliable Message Processing
-- Background Job Processing
-
-## Workflow Orchestration
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC" />
-<img src="https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge" />
-
-</div>
-
-- Temporal — Durable Execution & Workflow Orchestration
-- Long-Running Workflows
-- Retry & Failure Recovery
-- Distributed Workflow Management
-
----
+- Asynchronous Processing
+- Temporal Workflow Orchestration
+- Durable Execution, Retries & Failure Recovery
 
 ## Distributed Systems & Architecture 🌌
 
-- Microservices & Event-Driven Architecture
 - CQRS & Event Sourcing
 - Saga & Transactional Outbox Patterns
 - Change Data Capture (CDC)
@@ -253,84 +162,53 @@ Building maintainable, scalable, and production-ready backend applications using
 - Consistency Models
 - Fault Tolerance & Idempotency
 
----
-
-
-
-## Cloud & Infrastructure
+## Cloud & Infrastructure ☁️
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
 </div>
 
-- **Compute & Containers:** EC2, ECS, ECR, Lambda
+- **Cloud Platforms:** AWS, GCP
+- **Compute:** EC2, ECS, ECR, Lambda
 - **Storage & Databases:** S3, RDS
 - **Networking:** VPC, ALB, Route 53, CloudFront
-- **Monitoring:** CloudWatch
 - **Security:** IAM
-- **Infrastructure Scaling:** Auto Scaling
-- **Containerization:** Docker
-- **Orchestration:** Kubernetes
+- **Scaling & Monitoring:** Auto Scaling, CloudWatch
+- **Containers:** Docker, Kubernetes
 
-## CI/CD & Automation
+## CI/CD & Observability
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/Jenkins-A855F7?style=for-the-badge&logo=jenkins&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub_Actions-6D28D9?style=for-the-badge&logo=githubactions&logoColor=white" />
-
-</div>
-
-- Jenkins — Continuous Integration & Continuous Delivery
-- GitHub Actions — CI/CD Pipelines & Workflow Automation
-- Automated Build & Deployment Pipelines
-- Containerized Application Deployment
-
-## Monitoring & Observability
-
-<div align="center">
-
 <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
-
 </div>
 
-- Prometheus — Metrics & Monitoring
-- Grafana — Dashboards & Visualization
-- Application Logging
-- System Health Monitoring
-- Performance & Reliability Observability
+- **CI/CD:** Jenkins, GitHub Actions
+- **Monitoring:** Prometheus, Grafana, CloudWatch
+- **Practices:** Automated Builds, Deployment Pipelines, Application Logging, System Health Monitoring
 
 ---
 
 # `cross_platform_development` 📱
 
-Flutter is my secondary skill for building cross-platform applications.
+Flutter is my secondary skill for cross-platform application development.
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
-
 </div>
 
-- Flutter — Cross-Platform Application Development
-- Dart — Flutter Programming Language
-- Shared Codebase for Multiple Platforms
-- Mobile Application Development
+Flutter · Dart · Cross-Platform Application Development
 
 ---
 
 # `developer_tools` 🔧
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=postman,git,github,vscode&theme=dark" />
-
 </div>
 
-- Postman — API Development & Testing
-- Git — Version Control
-- GitHub — Collaboration & Code Hosting
-- VS Code — Development Environment
+Postman · Git · GitHub · VS Code
 
 ---
 
@@ -341,22 +219,10 @@ Flutter is my secondary skill for building cross-platform applications.
 <img src="https://img.shields.io/badge/BUILD_FOR_SCALE-A855F7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/DESIGN_FOR_FAILURE-6D28D9?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ENGINEER_FOR_RELIABILITY-C084FC?style=for-the-badge" />
-<img src="https://img.shields.io/badge/KEEP_IT_MAINTAINABLE-A855F7?style=for-the-badge" />
 
 </div>
 
 > Build systems that scale, survive failures, and remain maintainable.
-
-I believe good engineering is not just about writing code that works.
-
-It's about building systems that are:
-
-- Scalable
-- Reliable
-- Resilient
-- Maintainable
-- Observable
-- Designed for real-world complexity
 
 ---
 
@@ -364,11 +230,7 @@ It's about building systems that are:
 
 <div align="center">
 
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=deependracodes&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
-
-<br/><br/>
 
 </div>
 
