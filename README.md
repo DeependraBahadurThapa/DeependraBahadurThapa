@@ -256,18 +256,6 @@ Building maintainable, scalable, and production-ready backend applications using
 ---
 
 
-# `cloud_devops_deployment` ☁️
-
-Learning, building, deploying, and scaling backend applications using cloud infrastructure and DevOps practices.
-
-
-## Cloud & Infrastructure
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
-
-</div>
 
 ## Cloud & Infrastructure
 
