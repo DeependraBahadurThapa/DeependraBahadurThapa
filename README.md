@@ -270,13 +270,6 @@ Understanding and applying advanced distributed systems concepts for scalable an
 
 Learning, building, deploying, and scaling backend applications using cloud infrastructure and DevOps practices.
 
-## Cloud & Infrastructure
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
-
-</div>
 
 ## Cloud & Infrastructure
 
