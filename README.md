@@ -201,49 +201,14 @@ const deependra = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=deependracodes&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C084FC&icon_color=A855F7&text_color=F3E8FF&rank_icon=github" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deependracodes&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C084FC&text_color=F3E8FF" width="49%" />
-
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=deependracodes&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=deependracodes&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
-
 </div>
 
----
-
-# `featured_projects` 🚀
-
-<div align="center">
-
-<a href="https://github.com/deependracodes?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-A855F7?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-<!-- Add your actual project cards here -->
-
-<!--
-<a href="https://github.com/deependracodes/PROJECT_NAME">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=deependracodes&repo=PROJECT_NAME&bg_color=0D0B14&title_color=C084FC&text_color=F3E8FF&hide_border=true" />
-</a>
--->
-
----
-
-# `developer_activity` 📈
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deependracodes&bg_color=0D0B14&color=C084FC&line=A855F7&point=F3E8FF&area=true&hide_border=true&custom_title=DEVELOPER%20ACTIVITY" width="100%" />
-
-</div>
 
 ---
 
