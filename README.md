@@ -219,7 +219,7 @@ Postman · Git · GitHub · VS Code
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=deependracodes&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
+<img src="https://streak-stats.demolab.com?user=DeependraBahadurThapa&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
 
 </div>
 
