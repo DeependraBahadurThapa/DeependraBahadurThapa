@@ -38,6 +38,7 @@ const deependra = {
         "Node.js",
         "Express.js",
         "REST APIs",
+        "WebSocket"
         "gRPC",
         "GraphQL",
         "tRPC"
