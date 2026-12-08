@@ -62,8 +62,7 @@ const deependra = {
     ],
 
     workflowOrchestration: [
-        "Temporal",
-        "Inngest"
+        "Temporal"
     ],
 
     ormAndOdm: [
@@ -74,6 +73,7 @@ const deependra = {
 
     cloudAndInfrastructure: [
         "AWS",
+        "GCP",
         "Docker",
         "Kubernetes"
     ],
@@ -100,9 +100,7 @@ const deependra = {
     ],
 
     problemSolving: [
-        "DSA",
-        "High-Level Design (HLD)",
-        "Low-Level Design (LLD)"
+        "DSA"
     ],
 
     philosophy:
