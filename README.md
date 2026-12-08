@@ -236,7 +236,6 @@ Building maintainable, scalable, and production-ready backend applications using
 </div>
 
 - Temporal — Durable Execution & Workflow Orchestration
-- Inngest — Background Jobs & Event-Driven Workflows
 - Long-Running Workflows
 - Retry & Failure Recovery
 - Distributed Workflow Management
@@ -266,42 +265,6 @@ Understanding and applying advanced distributed systems concepts for scalable an
 
 ---
 
-# `ai_powered_backend_engineering` 🤖
-
-Combining backend engineering with AI capabilities to build modern AI-powered applications and intelligent workflows.
-
-- AI Interview Platforms
-- AI-Powered Application Builders
-- AI Music & Thumbnail Generation
-- AI Full-Stack Platforms
-- Context-Aware AI Backend Systems
-- AI Agent Utilities
-- Background AI Processing
-- Asynchronous AI Workflows
-- AI API Integration
-- AI-Powered Automation
-
-## AI Engineering Tools & Platforms
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/OpenAI_API-0D0B14?style=for-the-badge&logo=openai&logoColor=C084FC" />
-<img src="https://img.shields.io/badge/Google_Gemini-0D0B14?style=for-the-badge&logo=googlegemini&logoColor=C084FC" />
-<img src="https://img.shields.io/badge/E2B-6D28D9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC" />
-
-</div>
-
-- OpenAI API
-- Google Gemini API
-- E2B Cloud Sandboxes
-- Inngest
-- Temporal
-- Background Processing Systems
-- AI Agent Workflows
-
----
 
 # `cloud_devops_deployment` ☁️
 
@@ -315,14 +278,27 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 </div>
 
+## Cloud & Infrastructure
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
+
+</div>
+
+- AWS EC2 — Compute & Virtual Server Infrastructure
 - AWS ECS — Container Deployment & Management
 - AWS ECR — Container Image Registry
 - AWS RDS — Managed Relational Databases
 - AWS S3 — Object Storage
 - AWS Lambda — Serverless Computing
 - AWS IAM — Identity & Access Management
-- Load Balancers
-- Auto Scaling Groups
+- AWS ALB — Application Load Balancing
+- AWS Route 53 — DNS & Domain Routing
+- AWS CloudWatch — Monitoring, Logs & Metrics
+- AWS VPC — Virtual Private Cloud & Network Isolation
+- AWS CloudFront — Content Delivery Network
+- AWS Auto Scaling — Automatic Resource Scaling
 - Docker — Containerization
 - Kubernetes — Container Orchestration
 
