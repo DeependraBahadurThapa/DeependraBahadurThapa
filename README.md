@@ -162,6 +162,17 @@ const deependra = {
 - Docker — Containerization
 - Kubernetes — Container Orchestration
 
+## CI/CD & Automation
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions&theme=dark" />
+
+</div>
+
+- Jenkins — Continuous Integration & Continuous Delivery
+- GitHub Actions — CI/CD Pipelines & Workflow Automation
+
 ## Developer Tools
 
 <div align="center">
