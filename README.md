@@ -1,18 +1,16 @@
-# 👨‍💻 Deependra Bahadur | Backend Engineer
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B14,50:241044,100:6D28D9&height=220&section=header&text=DEEPENDRA%20BAHADUR&fontSize=42&fontColor=C084FC&animation=fadeIn&fontAlignY=35&desc=BACKEND%20ENGINEER%20%7C%20SYSTEMS%20DEVELOPER&descAlignY=58&descSize=18" width="100%" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D0B14,50:241044,100:6D28D9&height=220&section=header&text=DEEPENDRA%20BAHADUR&fontSize=42&fontColor=C084FC&animation=fadeIn&fontAlignY=35&desc=BACKEND%20ENGINEER%20%7C%20SYSTEMS%20DEVELOPER&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0B14,50:241044,100:6D28D9\&height=220\&section=header\&text=DEEPENDRA%20BAHADUR\&fontSize=42\&fontColor=C084FC\&animation=fadeIn\&fontAlignY=35\&desc=BACKEND%20ENGINEER%20%7C%20SYSTEMS%20DEVELOPER\&descAlignY=58\&descSize=18)" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=850&lines=4%2B+Years+of+Backend+Engineering;Node.js+%7C+TypeScript+%7C+Distributed+Systems;System+Design+%7C+HLD+%7C+LLD+%7C+DSA;AI-Powered+Backend+Engineering;Building+Scalable+%26+Reliable+Systems" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=850&lines=4%2B+Years+of+Backend+Engineering;Node.js+%7C+TypeScript+%7C+Distributed+Systems;System+Design+%7C+HLD+%7C+LLD+%7C+DSA;AI-Powered+Backend+Engineering;Building+Scalable+%26+Reliable+Systems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=850\&lines=4%2B+Years+of+Backend+Engineering;Node.js+%7C+TypeScript+%7C+Distributed+Systems;System+Design+%7C+HLD+%7C+LLD+%7C+DSA;AI-Powered+Backend+Engineering;Building+Scalable+%26+Reliable+Systems)" />
+<br/>
 
-\<br/>
+<img src="https://img.shields.io/badge/EXPERIENCE-4%2B_YEARS-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/INTEREST-DISTRIBUTED_SYSTEMS-C084FC?style=for-the-badge" />
 
-\<img src="[https://img.shields.io/badge/EXPERIENCE-4%2B_YEARS-A855F7?style=for-the-badge](https://img.shields.io/badge/EXPERIENCE-4%2B_YEARS-A855F7?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-6D28D9?style=for-the-badge](https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-6D28D9?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/INTEREST-DISTRIBUTED_SYSTEMS-C084FC?style=for-the-badge](https://img.shields.io/badge/INTEREST-DISTRIBUTED_SYSTEMS-C084FC?style=for-the-badge)" />
-
-\</div>
+</div>
 
 ---
 
@@ -115,11 +113,15 @@ const deependra = {
 
 # `core_engineering` 🧠
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/SYSTEM_DESIGN-A855F7?style=for-the-badge](https://img.shields.io/badge/SYSTEM_DESIGN-A855F7?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-6D28D9?style=for-the-badge](https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-6D28D9?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/HLD-C084FC?style=for-the-badge](https://img.shields.io/badge/HLD-C084FC?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/LLD-A855F7?style=for-the-badge](https://img.shields.io/badge/LLD-A855F7?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/DSA-6D28D9?style=for-the-badge](https://img.shields.io/badge/DSA-6D28D9?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/SYSTEM_DESIGN-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HLD-C084FC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLD-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DSA-6D28D9?style=for-the-badge" />
 
-\</div>
+</div>
 
 - Data Structures & Algorithms
 - High-Level Design (HLD)
@@ -161,11 +163,11 @@ Building maintainable, scalable, and production-ready backend applications using
 
 ## Backend Engineering
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,js,ts&theme=dark](https://skillicons.dev/icons?i=nodejs,express,js,ts\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,js,ts&theme=dark" />
 
-\</div>
+</div>
 
 - Node.js — Backend Runtime
 - Express.js — Backend Framework
@@ -178,28 +180,30 @@ Building maintainable, scalable, and production-ready backend applications using
 
 ## Database Engineering
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark](https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" />
 
-\</div>
+</div>
 
-| Technology        | Focus                           |
-| ----------------- | ------------------------------- |
-| MongoDB           | NoSQL & Document Data Modeling  |
-| PostgreSQL        | Relational Data Modeling        |
-| MySQL             | Relational Database Engineering |
-| Redis             | Caching & In-Memory Data        |
-| Database Indexing | Query Performance Optimization  |
-| Data Modeling     | Scalable Database Design        |
+| Technology | Focus |
+|---|---|
+| MongoDB | NoSQL & Document Data Modeling |
+| PostgreSQL | Relational Data Modeling |
+| MySQL | Relational Database Engineering |
+| Redis | Caching & In-Memory Data |
+| Database Indexing | Query Performance Optimization |
+| Data Modeling | Scalable Database Design |
 
 ## ORM & ODM
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge\&logo=mongoose\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/TypeORM-A855F7?style=for-the-badge&logo=typeorm&logoColor=white](https://img.shields.io/badge/TypeORM-A855F7?style=for-the-badge\&logo=typeorm\&logoColor=white)" />
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeORM-A855F7?style=for-the-badge&logo=typeorm&logoColor=white" />
 
-\</div>
+</div>
 
 - Mongoose — MongoDB Object Document Mapper
 - Prisma — Type-Safe Database ORM
@@ -207,16 +211,16 @@ Building maintainable, scalable, and production-ready backend applications using
 
 ## Messaging & Event Streaming
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark](https://skillicons.dev/icons?i=rabbitmq,kafka\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" />
 
-\</div>
+</div>
 
-| Technology   | Category                                 |
-| ------------ | ---------------------------------------- |
-| RabbitMQ     | Message Broker & Asynchronous Processing |
-| Apache Kafka | Distributed Event Streaming              |
+| Technology | Category |
+|---|---|
+| RabbitMQ | Message Broker & Asynchronous Processing |
+| Apache Kafka | Distributed Event Streaming |
 
 - Event-Driven Architecture
 - Producer & Consumer Patterns
@@ -225,11 +229,12 @@ Building maintainable, scalable, and production-ready backend applications using
 
 ## Workflow Orchestration
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC](https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge\&logo=temporal\&logoColor=C084FC)" /> \<img src="[https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge](https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge" />
 
-\</div>
+</div>
 
 - Temporal — Durable Execution & Workflow Orchestration
 - Inngest — Background Jobs & Event-Driven Workflows
@@ -277,13 +282,17 @@ Combining backend engineering with AI capabilities to build modern AI-powered ap
 - AI API Integration
 - AI-Powered Automation
 
-### AI Engineering Tools & Platforms
+## AI Engineering Tools & Platforms
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/OpenAI_API-0D0B14?style=for-the-badge&logo=openai&logoColor=C084FC](https://img.shields.io/badge/OpenAI_API-0D0B14?style=for-the-badge\&logo=openai\&logoColor=C084FC)" /> \<img src="[https://img.shields.io/badge/Google_Gemini-0D0B14?style=for-the-badge&logo=googlegemini&logoColor=C084FC](https://img.shields.io/badge/Google_Gemini-0D0B14?style=for-the-badge\&logo=googlegemini\&logoColor=C084FC)" /> \<img src="[https://img.shields.io/badge/E2B-6D28D9?style=for-the-badge](https://img.shields.io/badge/E2B-6D28D9?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge](https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC](https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge\&logo=temporal\&logoColor=C084FC)" />
+<img src="https://img.shields.io/badge/OpenAI_API-0D0B14?style=for-the-badge&logo=openai&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/Google_Gemini-0D0B14?style=for-the-badge&logo=googlegemini&logoColor=C084FC" />
+<img src="https://img.shields.io/badge/E2B-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Inngest-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Temporal-0D0B14?style=for-the-badge&logo=temporal&logoColor=C084FC" />
 
-\</div>
+</div>
 
 - OpenAI API
 - Google Gemini API
@@ -301,11 +310,11 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 ## Cloud & Infrastructure
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark](https://skillicons.dev/icons?i=aws,docker,kubernetes\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
 
-\</div>
+</div>
 
 - AWS ECS — Container Deployment & Management
 - AWS ECR — Container Image Registry
@@ -320,12 +329,12 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 ## CI/CD & Automation
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Jenkins-A855F7?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-A855F7?style=for-the-badge\&logo=jenkins\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GitHub_Actions-6D28D9?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-6D28D9?style=for-the-badge\&logo=githubactions\&logoColor=white)" />
+<img src="https://img.shields.io/badge/Jenkins-A855F7?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-6D28D9?style=for-the-badge&logo=githubactions&logoColor=white" />
 
-\</div>
+</div>
 
 - Jenkins — Continuous Integration & Continuous Delivery
 - GitHub Actions — CI/CD Pipelines & Workflow Automation
@@ -334,11 +343,11 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 ## Monitoring & Observability
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=prometheus,grafana&theme=dark](https://skillicons.dev/icons?i=prometheus,grafana\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
 
-\</div>
+</div>
 
 - Prometheus — Metrics & Monitoring
 - Grafana — Dashboards & Visualization
@@ -352,11 +361,11 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 Flutter is my secondary skill for building cross-platform applications.
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=flutter,dart&theme=dark](https://skillicons.dev/icons?i=flutter,dart\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
 
-\</div>
+</div>
 
 - Flutter — Cross-Platform Application Development
 - Dart — Flutter Programming Language
@@ -367,11 +376,11 @@ Flutter is my secondary skill for building cross-platform applications.
 
 # `developer_tools` 🔧
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=postman,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=postman,git,github,vscode\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=postman,git,github,vscode&theme=dark" />
 
-\</div>
+</div>
 
 - Postman — API Development & Testing
 - Git — Version Control
@@ -382,14 +391,14 @@ Flutter is my secondary skill for building cross-platform applications.
 
 # `engineering_philosophy` 🧩
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/BUILD_FOR_SCALE-A855F7?style=for-the-badge](https://img.shields.io/badge/BUILD_FOR_SCALE-A855F7?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/DESIGN_FOR_FAILURE-6D28D9?style=for-the-badge](https://img.shields.io/badge/DESIGN_FOR_FAILURE-6D28D9?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/ENGINEER_FOR_RELIABILITY-C084FC?style=for-the-badge](https://img.shields.io/badge/ENGINEER_FOR_RELIABILITY-C084FC?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/KEEP_IT_MAINTAINABLE-A855F7?style=for-the-badge](https://img.shields.io/badge/KEEP_IT_MAINTAINABLE-A855F7?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/BUILD_FOR_SCALE-A855F7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DESIGN_FOR_FAILURE-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ENGINEER_FOR_RELIABILITY-C084FC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/KEEP_IT_MAINTAINABLE-A855F7?style=for-the-badge" />
 
-\</div>
+</div>
 
 > Build systems that scale, survive failures, and remain maintainable.
 
@@ -408,42 +417,42 @@ It's about building systems that are:
 
 # `github_analytics` 📊
 
-\<div align="center">
+<div align="center">
 
-\<br/>\<br/>
+<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=deependracodes&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=deependracodes\&hide_border=true\&background=0D0B14\&ring=A855F7\&fire=C084FC\&currStreakLabel=C084FC\&sideLabels=F3E8FF\&dates=B8A9CC\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" width="70%" />
+<img src="https://streak-stats.demolab.com?user=deependracodes&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\</div>
+</div>
 
 ---
 
 # `connect` 🌐
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://linkedin.com/in/deependrabahadur](https://linkedin.com/in/deependrabahadur)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<a href="https://linkedin.com/in/deependrabahadur">
+<img src="https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<a href="mailto\:deependrabahadurr\@gmail.com">
-\<img src="[https://img.shields.io/badge/GMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GMAIL-A855F7?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<a href="mailto:deependrabahadurr@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<a href="[https://github.com/DeependraBahadurThapa](https://github.com/DeependraBahadurThapa)">
-\<img src="[https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/DeependraBahadurThapa">
+<img src="https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://leetcode.com/deependrabahadurr](https://leetcode.com/deependrabahadurr)">
-\<img src="[https://img.shields.io/badge/LEETCODE-A855F7?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LEETCODE-A855F7?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</a>
+<a href="https://leetcode.com/deependrabahadurr">
+<img src="https://img.shields.io/badge/LEETCODE-A855F7?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100\:C084FC&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6D28D9,100\:C084FC\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:C084FC&height=120&section=footer" width="100%" />
 
-\<sub>ACCESS GRANTED // ENGINEERING THE FUTURE // KEEP BUILDING\</sub>
+<sub>ACCESS GRANTED // ENGINEERING THE FUTURE // KEEP BUILDING</sub>
 
-\</div>
+</div>
