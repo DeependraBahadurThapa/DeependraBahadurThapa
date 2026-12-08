@@ -63,18 +63,7 @@ const deependra = {
     ciCd: ["Jenkins", "GitHub Actions"],
     monitoring: ["Prometheus", "Grafana"],
 
-    secondarySkills: ["Flutter", "Dart"],
-
-    focus: [
-        "System Design",
-        "Distributed Systems",
-        "Microservices",
-        "Database Optimization",
-        "Performance Engineering"
-    ],
-
-    philosophy:
-        "Build systems that scale, survive failures, and remain maintainable."
+    secondarySkills: ["Flutter", "Dart"]
 };
 ```
 
