@@ -247,15 +247,15 @@ const deependra = {
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<a href="https://linkedin.com/in/deependrabahadur">
 <img src="https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:deependrabahadurr@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/deependracodes">
+<a href="https://github.com/DeependraBahadurThapa">
 <img src="https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
