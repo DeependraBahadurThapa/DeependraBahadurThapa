@@ -259,7 +259,7 @@ const deependra = {
 <img src="https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+<a href="https://leetcode.com/deependrabahadurr">
 <img src="https://img.shields.io/badge/LEETCODE-A855F7?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
 
