@@ -59,6 +59,11 @@ const deependra = {
         "Kubernetes"
     ],
 
+    ciCd: [
+            "Jenkins",
+            "GitHub Actions"
+    ],
+
     tools: [
         "Postman",
         "Git",
