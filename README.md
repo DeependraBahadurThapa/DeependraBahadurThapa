@@ -251,8 +251,20 @@ const deependra = {
 
 <div align="center">
 
+<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<img src="https://img.shields.io/badge/LINKEDIN-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 <a href="https://github.com/deependracodes">
 <img src="https://img.shields.io/badge/GITHUB-A855F7?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+<img src="https://img.shields.io/badge/LEETCODE-A855F7?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
 
 <br/><br/>
