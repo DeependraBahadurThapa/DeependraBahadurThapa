@@ -31,6 +31,10 @@ const deependra = {
         "Express.js"
     ],
 
+    mobile-cross-platform: [
+        "Flutter"
+    ],
+
     databases: [
         "MongoDB",
         "PostgreSQL",
@@ -60,8 +64,8 @@ const deependra = {
     ],
 
     ciCd: [
-            "Jenkins",
-            "GitHub Actions"
+        "Jenkins",
+        "GitHub Actions"
     ],
 
     tools: [
@@ -97,6 +101,17 @@ const deependra = {
 <img src="https://skillicons.dev/icons?i=nodejs,express,js,ts&theme=dark" />
 
 </div>
+
+## Cross-Platform Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
+
+</div>
+
+- Flutter — Cross-Platform Application Development
+- Dart — Flutter Application Programming Language
 
 ## Database Engineering
 
