@@ -38,7 +38,7 @@ const deependra = {
         "Node.js",
         "Express.js",
         "REST APIs",
-        "WebSocket"
+        "WebSocket",
         "gRPC",
         "GraphQL",
         "tRPC"
@@ -242,26 +242,16 @@ Building maintainable, scalable, and production-ready backend applications using
 
 ---
 
-# `advanced_distributed_systems` 🌌
+## Distributed Systems & Architecture 🌌
 
-Understanding and applying advanced distributed systems concepts for scalable and resilient backend architectures.
-
-- CQRS
-- Saga Pattern
-- Event Sourcing
-- Transactional Outbox Pattern
+- Microservices & Event-Driven Architecture
+- CQRS & Event Sourcing
+- Saga & Transactional Outbox Patterns
 - Change Data Capture (CDC)
-- Distributed Transactions
-- API Gateways
-- Service Discovery
-- Distributed Locks
-- Replication
-- Sharding
+- Distributed Transactions & Locks
+- Replication & Sharding
 - Consistency Models
-- Fault Tolerance
-- Idempotency
-- Retry & Backoff Strategies
-- Resilient Service Communication
+- Fault Tolerance & Idempotency
 
 ---
 
@@ -279,21 +269,20 @@ Learning, building, deploying, and scaling backend applications using cloud infr
 
 </div>
 
-- AWS EC2 — Compute & Virtual Server Infrastructure
-- AWS ECS — Container Deployment & Management
-- AWS ECR — Container Image Registry
-- AWS RDS — Managed Relational Databases
-- AWS S3 — Object Storage
-- AWS Lambda — Serverless Computing
-- AWS IAM — Identity & Access Management
-- AWS ALB — Application Load Balancing
-- AWS Route 53 — DNS & Domain Routing
-- AWS CloudWatch — Monitoring, Logs & Metrics
-- AWS VPC — Virtual Private Cloud & Network Isolation
-- AWS CloudFront — Content Delivery Network
-- AWS Auto Scaling — Automatic Resource Scaling
-- Docker — Containerization
-- Kubernetes — Container Orchestration
+## Cloud & Infrastructure
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes&theme=dark" />
+</div>
+
+- **Compute & Containers:** EC2, ECS, ECR, Lambda
+- **Storage & Databases:** S3, RDS
+- **Networking:** VPC, ALB, Route 53, CloudFront
+- **Monitoring:** CloudWatch
+- **Security:** IAM
+- **Infrastructure Scaling:** Auto Scaling
+- **Containerization:** Docker
+- **Orchestration:** Kubernetes
 
 ## CI/CD & Automation
 
