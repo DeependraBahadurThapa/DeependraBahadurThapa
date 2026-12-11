@@ -213,17 +213,6 @@ Postman · Git · GitHub · VS Code
 
 > Build systems that scale, survive failures, and remain maintainable.
 
----
-
-# `github_analytics` 📊
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=DeependraBahadurThapa&hide_border=true&background=0D0B14&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=B8A9CC&currStreakNum=FFFFFF&sideNums=FFFFFF" width="70%" />
-
-</div>
-
----
 
 # `connect` 🌐
 
